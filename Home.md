@@ -9,5 +9,6 @@ There are four directives based on morris that represents the type of charts you
 
 ## Sample
 
-Check this simple sample on jsfidle
+Check this simple sample on [jsfidle](https://jsfiddle.net/st1s/0qqs6rhb/)
+
 <iframe width="100%" height="300" src="//jsfiddle.net/st1s/0qqs6rhb/embedded/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
