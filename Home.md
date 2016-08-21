@@ -14,6 +14,11 @@ Check this simple sample on [jsfidle](https://jsfiddle.net/st1s/0qqs6rhb/)
 <iframe width="100%" height="300" src="//jsfiddle.net/st1s/0qqs6rhb/embedded/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
 
 
+## What's next?
+
+- [Installing](https://angular-morris.io/#/docs/Installing)
+- [Examples](https://angular-morris.io/#/docs/Examples)
+
 ## Resource
 
 - Usage of dataFormat with line charts #45
