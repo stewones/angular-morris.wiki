@@ -45,9 +45,10 @@ https://jsfiddle.net/st1s/n6aaLckb/
 
 ## Top Contributors
 
-[<img alt="stewones" src="https://avatars.githubusercontent.com/u/719763?v=3&s=117" width="117">](https://github.com/stewones) |[<img alt="venkatramachandran" src="https://avatars.githubusercontent.com/u/4744258?v=3&s=117" width="117">](https://github.com/venkatramachandran) |[<img alt="rolaveric" src="https://avatars.githubusercontent.com/u/960670?v=3&s=117" width="117">](https://github.com/rolaveric) |
-:---: |:---: |:---: |
-[stewones](https://github.com/stewones) |[venkatramachandran](https://github.com/venkatramachandran) |[rolaveric](https://github.com/rolaveric) |
+| [st1s](https://github.com/stewones) | [venkatrama](https://github.com/venkatramachandran)  | [rolaveric](https://github.com/rolaveric)  |
+|---|---|---|
+| [<img alt="stewones" src="https://avatars.githubusercontent.com/u/719763?v=3&s=117" width="117">](https://github.com/stewones)   | [<img alt="venkatramachandran" src="https://avatars.githubusercontent.com/u/4744258?v=3&s=117" width="117">](https://github.com/venkatramachandran)  |  [<img alt="rolaveric" src="https://avatars.githubusercontent.com/u/960670?v=3&s=117" width="117">](https://github.com/rolaveric) |
+
 
 ## License
 `angular-morris` is open-source software licensed under [MIT](http://opensource.org/licenses/MIT), maintained by [@st1s](https://github.com/stewones) and some beautiful people around the world. Many thx to all s2. Feel free to open an issue or make a PR.
