@@ -1,12 +1,3 @@
-Add `angular.morris` as module dependency for your project then use it
-
-```js
-angular.module('my.app', [
-    'angular.morris'
-])
-```
-
-
 ## Bar Chart
 ```html
 <div
@@ -27,8 +18,7 @@ bar-colors='["#31C0BE", "#c7254e"]'>
 </div>
 ```
 
-<iframe width="100%" height="300" src="//jsfiddle.net/st1s/0qqs6rhb/embedded/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
-
+<iframe width="100%" height="300" src="//jsfiddle.net/st1s/0qqs6rhb/embedded/result,js,html,css" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
 
 ## Donut Chart
 ```html
@@ -47,7 +37,7 @@ donut-formatter='"currency"'>
 ```
 <p class="text-center">`donut-formatter` can either be a string for a filter name (eg. 'currency') or a reference to a scope function. [example in plunker](http://plnkr.co/edit/AsxnDG?p=preview)</p>
 
-<iframe width="100%" height="300" src="//jsfiddle.net/st1s/m2y6grao/embedded/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
+<iframe width="100%" height="300" src="//jsfiddle.net/st1s/m2y6grao/embedded/result,js,html,css" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
 
 
 ## Line Chart
@@ -69,7 +59,7 @@ line-labels='["Serie A", "Serie B"]'
 line-colors='["#31C0BE", "#c7254e"]'>
 </div>
 ```
-<iframe width="100%" height="300" src="//jsfiddle.net/st1s/zcr49umr/embedded/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
+<iframe width="100%" height="300" src="//jsfiddle.net/st1s/zcr49umr/embedded/result,js,html,css" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
 
 ## Area Chart
 ```html
@@ -91,4 +81,4 @@ line-colors='["#31C0BE", "#c7254e"]'>
 </div>
 ```
 
-<iframe width="100%" height="300" src="//jsfiddle.net/st1s/b4gb2mny/embedded/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
+<iframe width="100%" height="300" src="//jsfiddle.net/st1s/b4gb2mny/embedded/result,js,html,css" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
