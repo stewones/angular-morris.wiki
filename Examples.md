@@ -1,3 +1,11 @@
+Add `angular.morris` as module dependency for your project then use it
+
+```js
+angular.module('my.app', [
+    'angular.morris'
+])
+```
+
 ## Bar Chart
 ```html
 <div
