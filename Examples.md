@@ -26,7 +26,7 @@ bar-colors='["#31C0BE", "#c7254e"]'>
 </div>
 ```
 
-<iframe width="100%" height="300" src="//jsfiddle.net/st1s/0qqs6rhb/embedded/result,js,html,css" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
+<iframe width="100%" height="300" src="//jsfiddle.net/st1s/m2y6grao/embedded/result,js,html,css" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
 
 ## Donut Chart
 ```html
