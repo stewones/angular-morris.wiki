@@ -17,7 +17,16 @@ $ npm install angular-morris-chart --save
 
 [full from master branch](https://raw.githubusercontent.com/st1s/angular-morris-chart/master/src/build/module/angular-morris/angular-morris.js)
 
-### CDN 1.2 version
+### CDN 1.3 (new version)
+Minified version:
+[https://cdnjs.cloudflare.com/ajax/libs/angular-morris/1.3.0/angular-morris.min.js](https://cdnjs.cloudflare.com/ajax/libs/angular-morris/1.3.0/angular-morris.min.js)
+
+Full version:
+[https://cdnjs.cloudflare.com/ajax/libs/angular-morris/1.3.0/angular-morris.js](https://cdnjs.cloudflare.com/ajax/libs/angular-morris/1.3.0/angular-morris.js)
+
+
+
+### CDN 1.2 (old version)
 Minified version:
 [https://cdnjs.cloudflare.com/ajax/libs/angular-morris-chart/1.2.0/angular-morris-chart.min.js](https://cdnjs.cloudflare.com/ajax/libs/angular-morris-chart/1.2.0/angular-morris-chart.min.js)
 
@@ -35,7 +44,7 @@ Full version:
 
 ## Add our module
 ```
-<script src="//cdnjs.cloudflare.com/ajax/libs/angular-morris-chart/1.2.0/angular-morris-chart.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/angular-morris/1.3.0/angular-morris.min.js"></script>
 ```
 
 ## Inject dependency
