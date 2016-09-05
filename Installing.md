@@ -13,9 +13,9 @@ $ bower install angular-morris-chart --save
 $ npm install angular-morris-chart --save
 ```
 ### Download 
-[minified from master branch](https://raw.githubusercontent.com/st1s/angular-morris-chart/master/src/build/module/angular-morris/angular-morris.min.js)
+- [Minified from master branch](https://raw.githubusercontent.com/st1s/angular-morris/master/src/build/module/angular-morris/angular-morris.min.js)
 
-[full from master branch](https://raw.githubusercontent.com/st1s/angular-morris-chart/master/src/build/module/angular-morris/angular-morris.js)
+- [Full from master branch](https://raw.githubusercontent.com/st1s/angular-morris/master/src/build/module/angular-morris/angular-morris.js)
 
 ### CDN 1.3 (new version)
 Minified version:
